@@ -1,0 +1,101 @@
+{
+  "_aide": "Données de la page /seance-solutions. Pour annoncer un invité, remplir 'invite' dans la séance concernée. Pour ouvrir l'achat direct, renseigner 'lien_paiement_direct' du pays. 'whatsapp' = numéro au format international sans '+'. Si le numéro ivoirien est vide, le formulaire redirige vers le numéro béninois.",
+  "editions": {
+    "ci": {
+      "pays": "Côte d'Ivoire",
+      "ville": "Abidjan",
+      "jour": "Dernier samedi du mois",
+      "lieu": "Salle louée à Abidjan (à confirmer)",
+      "places": 60,
+      "format_places": "60 personnes",
+      "prix": 15000,
+      "duree": "3 heures",
+      "sur_place": "Eau et friandises",
+      "tables": "Tables de six personnes",
+      "whatsapp": "",
+      "lien_paiement_direct": "",
+      "moyens_paiement": "Wave, Orange Money, MTN MoMo"
+    },
+    "bj": {
+      "pays": "Bénin",
+      "ville": "Cotonou",
+      "jour": "Jeudi et vendredi de la même semaine",
+      "lieu": "Bureau de Promise Services",
+      "places": 40,
+      "format_places": "40 personnes, soit deux sessions de 20",
+      "prix": 10500,
+      "duree": "3 heures par session",
+      "sur_place": "Eau",
+      "tables": "Tables de quatre à cinq personnes",
+      "whatsapp": "2290167270636",
+      "lien_paiement_direct": "",
+      "moyens_paiement": "Mobile Money"
+    }
+  },
+  "seances": [
+    {
+      "numero": 1,
+      "mois": "Février",
+      "theme": "Spéciale prise de parole",
+      "invite": "",
+      "ci": { "date": "2027-02-27", "label": "Sam. 27 février" },
+      "bj": { "dates": ["2027-02-25", "2027-02-26"], "label": "Jeu. 25 et ven. 26 février" }
+    },
+    {
+      "numero": 2,
+      "mois": "Mars",
+      "theme": "Spéciale vente et closing",
+      "invite": "",
+      "ci": { "date": "2027-03-27", "label": "Sam. 27 mars" },
+      "bj": { "dates": ["2027-03-25", "2027-03-26"], "label": "Jeu. 25 et ven. 26 mars" }
+    },
+    {
+      "numero": 3,
+      "mois": "Avril",
+      "theme": "Spéciale communication et visibilité",
+      "invite": "",
+      "ci": { "date": "2027-04-24", "label": "Sam. 24 avril" },
+      "bj": { "dates": ["2027-04-22", "2027-04-23"], "label": "Jeu. 22 et ven. 23 avril" }
+    },
+    {
+      "numero": 4,
+      "mois": "Mai",
+      "theme": "Spéciale argent et gestion",
+      "invite": "",
+      "ci": { "date": "2027-05-29", "label": "Sam. 29 mai" },
+      "bj": { "dates": ["2027-05-27", "2027-05-28"], "label": "Jeu. 27 et ven. 28 mai" }
+    },
+    {
+      "numero": 5,
+      "mois": "Juin",
+      "theme": "Spéciale création de contenu",
+      "invite": "",
+      "ci": { "date": "2027-06-26", "label": "Sam. 26 juin" },
+      "bj": { "dates": ["2027-06-24", "2027-06-25"], "label": "Jeu. 24 et ven. 25 juin" }
+    },
+    {
+      "numero": 6,
+      "mois": "Juillet",
+      "theme": "Spéciale lancer petit, le MVP",
+      "invite": "",
+      "ci": { "date": "2027-07-31", "label": "Sam. 31 juillet" },
+      "bj": { "dates": ["2027-07-29", "2027-07-30"], "label": "Jeu. 29 et ven. 30 juillet" }
+    },
+    {
+      "numero": 7,
+      "mois": "Août",
+      "theme": "Spéciale marque personnelle",
+      "invite": "",
+      "ci": { "date": "2027-08-28", "label": "Sam. 28 août" },
+      "bj": { "dates": ["2027-08-26", "2027-08-27"], "label": "Jeu. 26 et ven. 27 août" }
+    },
+    {
+      "numero": 8,
+      "mois": "Septembre",
+      "theme": "Spéciale durer et se projeter",
+      "invite": "",
+      "ci": { "date": "2027-09-25", "label": "Sam. 25 septembre" },
+      "bj": { "dates": ["2027-09-23", "2027-09-24"], "label": "Jeu. 23 et ven. 24 septembre" }
+    }
+  ]
+}

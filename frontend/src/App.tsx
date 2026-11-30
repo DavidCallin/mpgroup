@@ -37,6 +37,7 @@ import ManageEvenements from './pages/admin/ManageEvenements'
 import SeanceEntrepreneuriale from "@/pages/SeanceEntrepreneuriale";
 import Activites from './pages/Activites'
 import BureautiqueEssentielle from './pages/BureautiqueEssentielle'
+import SeanceSolutions from './pages/SeanceSolutions'
 
 
 
@@ -423,6 +424,17 @@ const SeanceEntrepreneurialeRoute = createRoute({
   ),
 });
 
+const SeanceSolutionsRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/seance-solutions',
+  component: () => (
+    <>
+      <ScrollToTop />
+      <SeanceSolutions />
+    </>
+  ),
+})
+
 // Create route tree
 const routeTree = rootRoute.addChildren([
   indexRoute,
@@ -454,6 +466,7 @@ const routeTree = rootRoute.addChildren([
   SeanceEntrepreneurialeRoute,
   activitesRoute,
   BureautiqueEssentielleRoute,
+  SeanceSolutionsRoute,
 ])
 
 // Create router

@@ -558,6 +558,12 @@ const translations = {
     'activites.BureautiqueEssentielle.date': 'Prochaine cohorte : Novembre',
     'activites.BureautiqueEssentielle.duration': '2h00 / séance, 4 semaines',
     'activites.BureautiqueEssentielle.capacity': '15 personnes max',
+    'activites.seanceSolutions.title': 'Séance Solutions - Édition 2027',
+    'activites.seanceSolutions.description':
+      "Trois heures en petit comité avec un invité différent chaque mois. Tu viens avec un problème, tu repars avec une compétence et des solutions.",
+    'activites.seanceSolutions.date': 'Février à septembre 2027 · Bénin et Côte d\'Ivoire',
+    'activites.seanceSolutions.duration': '3h00 / séance, 1 fois par mois',
+    'activites.seanceSolutions.capacity': '40 places au Bénin, 60 en Côte d\'Ivoire',
 
     'seanceEntrepreneuriale.soldOut.seo.title': 'Session complète | D\'ici là - MP GROUP',
     'seanceEntrepreneuriale.soldOut.seo.description': 'Cette session de la Séance Entrepreneuriale affiche complet. Retrouvez les informations pratiques et contactez-nous pour la prochaine date.',
@@ -1122,6 +1128,12 @@ const translations = {
     'activites.BureautiqueEssentielle.date': 'Next cohort: November',
     'activites.BureautiqueEssentielle.duration': '2h00 / session, 4 weeks',
     'activites.BureautiqueEssentielle.capacity': '15 people max',
+    'activites.seanceSolutions.title': 'Séance Solutions - 2027 Edition',
+    'activites.seanceSolutions.description':
+      'Three hours in a small group with a different guest every month. Come with a problem, leave with a skill and solutions.',
+    'activites.seanceSolutions.date': 'February to September 2027 · Benin and Côte d\'Ivoire',
+    'activites.seanceSolutions.duration': '3h00 / session, once a month',
+    'activites.seanceSolutions.capacity': '40 seats in Benin, 60 in Côte d\'Ivoire',
 
     'seanceEntrepreneuriale.soldOut.seo.title': 'Fully booked | From Here to There - MP GROUP',
     'seanceEntrepreneuriale.soldOut.seo.description': 'This Entrepreneurial Session is fully booked. Find the practical details and contact us for the next date.',

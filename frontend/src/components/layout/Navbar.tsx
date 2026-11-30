@@ -35,6 +35,7 @@ export function Navbar() {
     '/admin/reset-link-sent',
     '/admin/reset-password',
     '/activites',
+    '/seance-solutions',
   ]
   
   const isValidRoute = validRoutes.includes(location.pathname) || 

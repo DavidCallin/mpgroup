@@ -15,6 +15,7 @@ const routes = [
   { path: '/founder', priority: '0.7', changefreq: 'monthly' },
   { path: '/news', priority: '0.8', changefreq: 'weekly' },
   { path: '/contact', priority: '0.9', changefreq: 'monthly' },
+  { path: '/seance-solutions', priority: '0.8', changefreq: 'weekly' },
   { path: '/privacy-policy', priority: '0.3', changefreq: 'yearly' },
   { path: '/terms-of-service', priority: '0.3', changefreq: 'yearly' }
 ];

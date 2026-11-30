@@ -52,6 +52,18 @@ const staticActivities: StaticActivity[] = [
     status: "a_venir",
     visible: true,
   },
+  {
+    slug: "seance-solutions",
+    route: "/seance-solutions",
+    titleKey: "activites.seanceSolutions.title",
+    categoryKey: "activites.category.atelier",
+    descriptionKey: "activites.seanceSolutions.description",
+    dateKey: "activites.seanceSolutions.date",
+    durationKey: "activites.seanceSolutions.duration",
+    capacityKey: "activites.seanceSolutions.capacity",
+    status: "a_venir",
+    visible: true,
+  },
   // Prochaine activité (hors séance entrepreneuriale) à ajouter ici.
 ];
 
